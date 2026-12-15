@@ -6,19 +6,20 @@
 
 | 组件 | 当前版本 | 说明 |
 |---|---|---|
-| 测试与评估方案 | `v1.0.0` | 详见 [TEST_AND_EVALUATION_PLAN_v1.0.0.md](./docs/TEST_AND_EVALUATION_PLAN_v1.0.0.md) |
+| 测试与评估方案 | `v1.1.0` | 经三路独立审计重构封版，详见 [TEST_AND_EVALUATION_PLAN_v1.0.0.md](./docs/TEST_AND_EVALUATION_PLAN_v1.0.0.md) |
 | 基准引擎 `etf_bench_engine` | 待构建 (`v1.0.0`) | 即将按方案落地并附带黄金回归测试集 |
 | 实盘基准口径 | `LIVE_100K_FREE5_COMM0P5BPS_SLIP5BPS` | 10 万元本金、免 5、万 0.5 佣金、0.05% 主滑点（含 0.15%/0.25% 压测） |
 | 标准测试池 | Pool-A (355 T+1) / Pool-B (129 T+0) / Pool-C (484 全资产) | 基于清洗数据包，截止日对齐 `2026-12-11` |
 
 ## 仓库目录结构
 
-- `docs/TEST_AND_EVALUATION_PLAN_v1.0.0.md`：完整的测试方案与客观评估方案
+- `docs/TEST_AND_EVALUATION_PLAN_v1.0.0.md`：完整的测试方案、绝对锚点评估方案与实盘熔断协议（`v1.1.0`）
 - `docs/adr/`：关键架构决策记录（ADR-0001 至 ADR-0003）
+- `scripts/validate_spec.py`：Code-First 方案确定性校验门禁脚本
 - `GLOSSARY.md`：项目统一领域术语表
 - `CHANGELOG.md`：全局版本演进与项目归档日志
 - `engine/`：版本化冻结的统一日频回测引擎（与策略物理隔离）
-- `projects/`：每次回测的独立归档项目目录（含代码快照、`run_manifest.json` 四重指纹与评估报表）
+- `projects/`：每次回测的独立归档项目目录（含代码快照、六维 `run_manifest.json` 指纹与评估报表）
 
 ## 历史回测项目索引
 
