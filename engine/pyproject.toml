@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "etf-bench-engine"
+version = "1.0.0"
+description = "Versioned, deterministic China A-share & T+0 ETF daily backtest benchmark engine."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=16.0",
+    "scipy>=1.11",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["etf_bench_engine*"]
+
+[tool.setuptools.package-data]
+etf_bench_engine = ["VERSION"]
