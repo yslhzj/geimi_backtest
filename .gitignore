@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Large binary datasets (tracked via DATA_MANIFEST.json SHA-256, not pushed directly)
+*.parquet
+*.zip
+*.pkl
+*.h5
+
+# Secrets & local env
+.env
+.env.*
+*token*
+*secret*
+*.pem
+*.key
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
